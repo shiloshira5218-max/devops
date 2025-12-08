@@ -1,6 +1,6 @@
 package com.example.devops.controller;
 
-import com.example.devops.student.Student;
+
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -19,11 +19,11 @@ public class Controller {
     public ResponseEntity<?> java(){
         return new ResponseEntity<>("Hello java!", HttpStatus.OK);
     }
-    Student student=new Student();
+
 
     @RequestMapping(value = "/student", method = RequestMethod.GET)
     public ResponseEntity<?> student(){
-        return new ResponseEntity<>("hello my name is "+student.getName()+" and imy age is "+student.getAge(), HttpStatus.OK);
+        return new ResponseEntity<>("hello my name is "+" and imy age is ", HttpStatus.OK);
     }
 
 }
